@@ -80,3 +80,11 @@ The `NonceField` class implements Unprefix\TemplateInterface from [unprefix/unpr
 The file is searched within the `views` directory two level up of the `src/` directory.
 
 It is possible to filter the template path by hooking into `tmploader_template_file_path` filter as you can see in [Loader.php](https://github.com/widoz/template-loader/blob/master/src/Loader.php#L256)
+
+Also, like other classes you can use an helper function to print the field at once.
+
+```php
+use Unprefix\Nonce\NonceField;
+
+NonceField::field('nonce_action', 'nonce_name', true);
+```
