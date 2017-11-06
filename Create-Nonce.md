@@ -1,5 +1,3 @@
-# Create a nonce
-
 ## Create a basic Nonce
 
 ```php
